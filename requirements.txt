@@ -1,0 +1,8 @@
+# Python 3.10; install the matching CPU/CUDA PyTorch wheel first (README).
+torch==2.4.1
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.4.2
+# Historical chemical-feature runtime; do not upgrade without equivalence checks.
+rdkit-pypi==2022.9.5

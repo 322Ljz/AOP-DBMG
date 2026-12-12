@@ -1,0 +1,1 @@
+CONFIG = {'dropout': 0.3, 'max_len': 50, 'batch_size': 64, 'lr': 0.001, 'weight_decay': 0.0001, 'max_epochs': 200, 'patience': 20, 'threshold': 0.5, 'gradient_clip_norm': 1.0, 'cv_threads': 14, 'full_threads': 1, 'full_epochs': {'anox_frs': 12, 'anoxpp': 32, 'aopp_cv': 29, 'combined_rebuilt': 10}}
