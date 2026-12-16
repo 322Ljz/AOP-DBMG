@@ -1,4 +1,4 @@
-"""Frozen AOP-DMMG: packed sequence and residue-chemical graph branches."""
+"""Frozen AOP-DBMG: packed sequence and residue-chemical graph branches."""
 import math
 import torch
 from torch import nn
