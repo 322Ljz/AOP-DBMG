@@ -1,10 +1,10 @@
-# AOP-DMMG
+# AOP-DBMG
 
-AOP-DMMG predicts antioxidant peptide annotations using sequence context, fixed residue-level chemical graphs, and modulated gated fusion.
+AOP-DBMG predicts antioxidant peptide annotations using sequence context, fixed residue-level chemical graphs, and modulated gated fusion.
 
 ## Usage
 
-Install dependencies in an isolated Python 3.10 environment, then run from the AOP-DMMG directory:
+Install dependencies in an isolated Python 3.10 environment, then run from the AOP-DBMG directory:
 
 ```bash
 python -m pip install -r requirements.txt
